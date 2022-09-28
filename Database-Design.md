@@ -1,0 +1,2 @@
+![ER Schema](https://github.com/mistaround/group-centric-social-network-webapp/blob/main/Documents/Wiki:Documentation%20Checks/ER%20Diagram%20and%20Schema/Entity%20Relationship%20Diagram.jpg)
+![ER](https://github.com/mistaround/group-centric-social-network-webapp/blob/main/Documents/Wiki:Documentation%20Checks/ER%20Diagram%20and%20Schema/ER%20Diagram.png)
